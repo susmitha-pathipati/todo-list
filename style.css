@@ -1,0 +1,38 @@
+
+/* Body design */
+body {
+    text-align: center;
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+/* Heading design */
+h1 {
+    color: white;
+    background-color: purple;
+    padding: 20px;
+}
+
+/* Input box */
+input {
+    padding: 10px;
+    border: 2px solid purple;
+}
+
+/* Add button */
+button {
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Task list */
+li {
+    background-color: white;
+    padding: 10px;
+    margin: 10px auto;
+    width: 200px;
+    list-style: none;
+}

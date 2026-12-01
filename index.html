@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo List</title>
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>MY TO-DO LIST</h1>
+
+    <input type="text" id="task" placeholder="Enter task">
+
+    <button onclick="add()">ADD</button>
+
+    <ul id="list"></ul>
+
+    <script>
+
+        function add()
+        {
+            let a = document.getElementById("task").value;
+
+            if (a == "")
+            {
+                alert("Enter a task");
+            }
+            else
+            {
+                let b = document.createElement("li");
+
+                b.innerHTML = a;
+
+                document.getElementById("list").appendChild(b);
+
+                document.getElementById("task").value = "";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
